@@ -1,0 +1,35 @@
+{
+    "name": "Genkart - Custom Fashion Store",
+    "short_name": "Genkart",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#00BCD4",
+    "theme_color": "#00BCD4",
+    "description": "Genkart - Style. Customize. Own it. Modern e-commerce app for customizable fashion products.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

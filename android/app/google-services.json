@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "696302730793",
+    "project_id": "genkart-app",
+    "storage_bucket": "genkart-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696302730793:android:85cc06eef65b1d4bd96638",
+        "android_client_info": {
+          "package_name": "com.genkart.store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBToEeR78dikxJQxZVRImnpit5ktrz6tlo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

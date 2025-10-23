@@ -1,0 +1,45 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "GenKart - Chrome Desktop",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "args": [
+                "-d",
+                "chrome",
+                "--web-renderer",
+                "html"
+            ],
+            "console": "debugConsole"
+        },
+        {
+            "name": "GenKart - Mobile Debug",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "console": "debugConsole"
+        },
+        {
+            "name": "GenKart - Mobile Profile",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "args": [
+                "--profile"
+            ],
+            "console": "debugConsole"
+        },
+        {
+            "name": "GenKart - Mobile Release",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "args": [
+                "--release"
+            ],
+            "console": "debugConsole"
+        }
+    ]
+}
